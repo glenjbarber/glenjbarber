@@ -322,15 +322,15 @@ My first choice, Ed Maste, became the Release Engineering liaison later, during 
 
 ## June 2023: My termination from Netgate
 
+Some time before my termination, Jim Thompson told me that Scott Long had tried to have me fired from Netgate. This was separate from the earlier situation in which I had called Scott out for trying to have me fired from the FreeBSD Foundation and expelled from the FreeBSD Project.
+
 On June 14, 2023, Jim Thompson fired me from Netgate.
 
-Scott Davis was present on the call with Jim Thompson when he fired me. Scott Davis is a witness to that conversation.
+Scott Davis was present on the call with Jim Thompson when I was fired. Scott Davis is a witness to that conversation.
 
 The firing itself was not documented in an email in my archive, so I am stating this as my account of what happened.
 
-Jim gave reasons that he himself said were not legal.
-
-I later learned from Jim that Scott Long had also tried to have me fired from Netgate. This was separate from the conversation in which I had called Scott out for trying to have me fired from the FreeBSD Foundation and expelled from the FreeBSD Project.
+Jim gave reasons for the termination that he himself said were not legal.
 
 Three weeks after the firing, I sent Jim an email concerning retaliatory termination laws in Pennsylvania and Texas.
 
