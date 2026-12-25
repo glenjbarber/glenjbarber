@@ -274,15 +274,63 @@ I left the Foundation to take a position at Netgate, where I continued working a
 
 That distinction matters because leaving the Foundation and leaving the FreeBSD Project were two entirely different things. I continued doing release engineering work for years afterward.
 
+## March 2022: Requesting a new Core Team liaison
+
+On March 3, 2022, at 03:16 UTC, I wrote to the FreeBSD Core Team, copying the Release Engineering mailing list, formally requesting a new liaison between the Core and Release Engineering teams.
+
+I cited differences that could not be resolved, both personally and professionally. I deliberately declined to provide further details.
+
+At the time, Scott Long was the liaison between Core and Release Engineering.
+
+Fifteen minutes later, [redacted] replied, asking if I and Release Engineering had thoughts on who on Core we would like to work with.
+
+At 03:41 UTC, Scott Long replied.
+
+He wrote:
+
+> Hi everyone,
+> I recently stepped down from Netgate. I wish Jim, Glen, and everyone else there the best. It's also not lost on me that I've been minimally involved in core@ for quite a while, so I do not intend to run for a spot in the upcoming election. I am neutral/supportive of Glen's request and will recuse myself from the conversation unless others have direct questions for me.
+> Scott
+
+[Redacted] replied to Scott, thanking him for the confirmation and wishing him well.
+
+At 04:10 UTC, I answered the question about who I would like to work with. I provided three choices, in order, speaking with my Release Engineering Lead hat on.
+
+Those choices were Ed Maste, Mark Johnston, and [redacted].
+
+At 04:55 UTC, I forwarded my original request to the Release Engineering mailing list alone. I included the background I had deliberately withheld from Core.
+
+I wrote:
+
+> If you have not noticed, I requested a new liaison between Core and RE. Not like Scott was doing much of anything the past year, productive or otherwise.
+> But, for some background, we had a bit of a falling out recently, again, after he had left working at Netgate.
+> I am going to be completely blunt here: I am sick of his shit anymore.
+> That said, I had requested a change in who is liaison between Core and RE, Ed Maste, my former boss, Mark Johnston, with whom I had no prior working relationship outside of the Project, and [redacted], someone with whom I can legitimately have productive conversations.
+> Sorry to drop this on you all last minute, but Scott had pissed me off for the last time, and I have had enough of his erosive demeanor.
+
+The change was then made.
+
+On March 4, 2022, I committed the website change titled "administration: remove scottl as core/re liaison."
+
+On March 6, Mark Johnston volunteered to take on the role. He wrote that he would be willing to act as the Core liaison and that he was looking forward to working with me.
+
+I thanked him, and on that same day committed the website change titled "administration: add markj as the core/re liaison."
+
+The new liaison arrangement therefore took effect in March 2022, not July.
+
+My first choice, Ed Maste, became the Release Engineering liaison later, during the July 2022 reshuffle under the new Core team.
+
 ## June 2023: My termination from Netgate
 
 On June 14, 2023, Jim Thompson fired me from Netgate.
+
+Scott Davis was present on the call with Jim Thompson when he fired me. Scott Davis is a witness to that conversation.
 
 The firing itself was not documented in an email in my archive, so I am stating this as my account of what happened.
 
 Jim gave reasons that he himself said were not legal.
 
-I later discovered that Scott Long had been the catalyst for the firing. I had called Scott out for trying to have me fired from the FreeBSD Foundation and expelled from the FreeBSD Project. Jim caught wind of that discussion and incorrectly believed it had been about him and Netgate.
+I later learned from Jim that Scott Long had also tried to have me fired from Netgate. This was separate from the conversation in which I had called Scott out for trying to have me fired from the FreeBSD Foundation and expelled from the FreeBSD Project.
 
 Three weeks after the firing, I sent Jim an email concerning retaliatory termination laws in Pennsylvania and Texas.
 
@@ -322,9 +370,9 @@ I replied:
 
 > So, not a lawyer keeping an eye on it. Is that a correct assessment?
 
-The following day, Scott Long sent a message to all FreeBSD developers with the subject "Enough."
+The following day, Scott Long sent a message to all FreeBSD developers with the subject "Enough." As I recall, the message he was responding to had been forwarded to him by Deb.
 
-He forwarded my question and announced that he was leaving FreeBSD.
+He responded to that forwarded message and announced that he was leaving FreeBSD.
 
 He wrote:
 
@@ -378,9 +426,9 @@ This was also where I raised the concern about nepotism within the Foundation.
 
 The email exchange was not the only communication taking place during this period. There was a separate discussion about phone numbers and arranging a call. I spoke with [redacted] for almost two hours. That call is not itself in the email archive, but the correspondence documents the arrangements for it in the "Phone numbers" subthread.
 
-There was also a separate conversation involving John Baldwin. I wrote:
+There was also a separate conversation involving [redacted]. I wrote:
 
-> John and I talked. For 3 hours and 16 minutes. John is in that small group of people I trust.
+> [redacted] and I talked. For 3 hours and 16 minutes. [redacted] is in that small group of people I trust.
 
 I include that because the people involved in these conversations mattered to me. I was not treating every person in the Project as an adversary. There were people I trusted, and there were people with whom I was still trying to have constructive conversations.
 
