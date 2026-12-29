@@ -1,5 +1,28 @@
 # Clearing My Name
 
+## Preface
+
+Truth has never been required to be convenient, comfortable, or timely for those who would rather it not be told.
+
+The account that has stood until now has done reputational damage to me, in part because it was presented without information that would have materially changed the context in which it was understood.
+
+I can, however, correct the record.
+My decision not to disclose everything at the time left room for conclusions that did not reflect the complete reality.
+That silence allowed an incomplete account to stand, and I recognize that the absence of information can be just as consequential as the information itself.
+
+This document is not an attempt to rewrite history, manufacture sympathy, or demand reconsideration.
+It is the disclosure of facts that were previously left untold.
+
+A reputation, once damaged, does not automatically recover when the missing facts finally come to light.
+Nor does the passage of time correct a record that was incomplete from the beginning.
+But the record can still be corrected, and the truth can still be made available.
+
+I am not asking anyone to reach a particular conclusion.
+I am making sure they have the opportunity to reach one based on the whole truth.
+
+What others choose to do with that truth is their responsibility.
+My responsibility, to myself, is making sure the complete account is finally available.
+
 Names of several people have been redacted because they were not related to the problems being raised.
 
 I have been sitting on this for a while, and after a long period of retrospection, have decided now is the time for full disclosure.
